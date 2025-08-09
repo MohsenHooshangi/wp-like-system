@@ -1,0 +1,34 @@
+.input-group{
+    display: flex;
+    flex-direction: column;
+}
+.element-wrapper{
+    display: flex;
+    flex-direction: column;
+}
+.element-wrapper input ,.element-wrapper select{
+    border: 1px solid #efefef;
+    height: 46px;
+    width: 400px;
+}
+.element-wrapper label{
+    margin: 16px 0;
+    font-weight: bold;
+}
+
+.rp_wrapper .form-table th[scope=row]{
+    display: none;
+}
+.input-group div{
+    display: flex;
+    align-items: center;
+}
+.input-group div output{
+    margin-right: 10px;
+    background-color: #ebe8e8;
+    padding: 5px;
+    border-radius: 5px;
+}
+.fixed-position-option{
+    display: none;
+}
